@@ -6,7 +6,7 @@ export const siteConfig = {
     { label: "Inicio", href: "#hero" },
     { label: "Funcionalidades", href: "#features" },
     { label: "Tecnologia", href: "#technology" },
-    { label: "Contacto", href: "#cta" },
+    { label: "Contacto", href: "#contacto" },
   ],
 } as const;
 
@@ -73,7 +73,7 @@ export const footerLinks = {
     { label: "Nosotros", href: "#technology" },
     { label: "Blog", href: "#" },
     { label: "Carreras", href: "#" },
-    { label: "Contacto", href: "#cta" },
+    { label: "Contacto", href: "#contacto" },
   ],
   legal: [
     { label: "Privacidad", href: "#" },
