@@ -3,16 +3,27 @@
 import { motion } from "framer-motion";
 import { fadeInUp, staggerContainer } from "@/lib/animations";
 import { features } from "@/lib/site-data";
-import { Zap, BarChart3, Shield, Layers, Plug, Headphones } from "lucide-react";
+import {
+  FileText,
+  Monitor,
+  FileCheck,
+  CheckSquare,
+  Package,
+  ShoppingCart,
+  Wallet,
+  Users,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 const iconMap: Record<string, LucideIcon> = {
-  Zap,
-  BarChart3,
-  Shield,
-  Layers,
-  Plug,
-  Headphones,
+  FileText,
+  Monitor,
+  FileCheck,
+  CheckSquare,
+  Package,
+  ShoppingCart,
+  Wallet,
+  Users,
 };
 
 export function FeaturesSection() {
@@ -30,20 +41,20 @@ export function FeaturesSection() {
             variants={fadeInUp}
             className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary px-4 py-1.5 text-xs font-medium text-muted-foreground"
           >
-            Funcionalidades
+            Modulos a la medida
           </motion.span>
           <motion.h2
             variants={fadeInUp}
             className="mt-4 text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl font-mono"
           >
-            Todo lo que necesitas para escalar
+            Todo lo que necesitas para tu empresa
           </motion.h2>
           <motion.p
             variants={fadeInUp}
             className="mx-auto mt-4 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground"
           >
-            Herramientas poderosas disenadas para equipos ambiciosos que buscan
-            resultados extraordinarios.
+            Facturacion electronica, inventario, compras, gastos y mucho mas.
+            Modulos disenados para que tengas el control total de tu negocio.
           </motion.p>
         </motion.div>
 
@@ -52,7 +63,7 @@ export function FeaturesSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-50px" }}
-          className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+          className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
         >
           {features.map((feature) => {
             const Icon = iconMap[feature.icon];
@@ -69,7 +80,7 @@ export function FeaturesSection() {
                 <h3 className="text-lg font-semibold text-foreground">
                   {feature.title}
                 </h3>
-                <p className="mt-2 leading-relaxed text-muted-foreground">
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   {feature.description}
                 </p>
               </motion.div>

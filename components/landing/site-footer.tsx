@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { Mail, Phone, Globe } from "lucide-react";
 import { fadeInUp, staggerContainer } from "@/lib/animations";
 import { siteConfig, footerLinks } from "@/lib/site-data";
 
@@ -25,13 +26,43 @@ export function SiteFooter() {
                 height={40}
                 className="rounded-lg"
               />
-              <span className="text-lg font-bold tracking-tight text-foreground font-mono">
-                {siteConfig.name}
-              </span>
+              <div className="flex flex-col">
+                <span className="text-lg font-bold leading-tight tracking-tight text-foreground font-mono">
+                  {siteConfig.product}
+                </span>
+                <span className="text-[10px] font-medium uppercase tracking-widest text-muted-foreground">
+                  {siteConfig.productTagline}
+                </span>
+              </div>
             </a>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
               {siteConfig.description}
             </p>
+            <div className="mt-5 flex flex-col gap-2">
+              <a
+                href={`mailto:${siteConfig.contactEmail}`}
+                className="flex items-center gap-2 text-xs text-muted-foreground transition-colors hover:text-foreground"
+              >
+                <Mail className="h-3.5 w-3.5" />
+                {siteConfig.contactEmail}
+              </a>
+              <a
+                href={`tel:${siteConfig.contactPhone.replace(/\s/g, "")}`}
+                className="flex items-center gap-2 text-xs text-muted-foreground transition-colors hover:text-foreground"
+              >
+                <Phone className="h-3.5 w-3.5" />
+                {siteConfig.contactPhone}
+              </a>
+              <a
+                href={`https://${siteConfig.website}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-xs text-muted-foreground transition-colors hover:text-foreground"
+              >
+                <Globe className="h-3.5 w-3.5" />
+                {siteConfig.website}
+              </a>
+            </div>
           </motion.div>
 
           <motion.div variants={fadeInUp}>
@@ -88,17 +119,17 @@ export function SiteFooter() {
           className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 md:flex-row"
         >
           <p className="text-sm text-muted-foreground">
-            {"2026 Grupo Odren. Todos los derechos reservados."}
+            {"2026 Grupo Odren \u00B7 +Control Sistema de Facturacion. Todos los derechos reservados."}
           </p>
           <div className="flex items-center gap-6">
             <a href="#" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              LinkedIn
+              Facebook
             </a>
             <a href="#" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              Twitter
+              Instagram
             </a>
             <a href="#" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              GitHub
+              YouTube
             </a>
           </div>
         </motion.div>

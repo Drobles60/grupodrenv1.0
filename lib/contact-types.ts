@@ -32,10 +32,12 @@ export const contactFormSchema = z.object({
     .max(150, "El nombre de empresa es demasiado largo"),
   asunto: z.enum(
     [
-      "Consulta general",
-      "Solicitar demo",
+      "Prueba gratis",
+      "Facturacion electronica",
+      "Factura POS",
+      "Inventario y compras",
       "Soporte tecnico",
-      "Alianzas",
+      "Planes y precios",
       "Otro",
     ],
     { errorMap: () => ({ message: "Selecciona un asunto" }) }
@@ -49,9 +51,11 @@ export const contactFormSchema = z.object({
 export type ContactFormData = z.infer<typeof contactFormSchema>;
 
 export const asuntoOptions = [
-  "Consulta general",
-  "Solicitar demo",
+  "Prueba gratis",
+  "Facturacion electronica",
+  "Factura POS",
+  "Inventario y compras",
   "Soporte tecnico",
-  "Alianzas",
+  "Planes y precios",
   "Otro",
 ] as const;

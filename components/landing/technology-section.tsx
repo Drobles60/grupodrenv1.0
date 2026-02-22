@@ -6,10 +6,11 @@ import { techStats } from "@/lib/site-data";
 import { CheckCircle2 } from "lucide-react";
 
 const benefits = [
-  "Arquitectura cloud-native escalable",
-  "APIs RESTful y GraphQL integradas",
-  "Machine Learning aplicado a tus datos",
-  "Cumplimiento con GDPR y normativas locales",
+  "Cumplimiento total con normativas DIAN",
+  "Facturacion electronica en segundos",
+  "Acceso desde cualquier dispositivo",
+  "Acompanamiento permanente de asesores expertos",
+  "Actualizaciones automaticas sin costo adicional",
 ];
 
 export function TechnologySection() {
@@ -27,21 +28,22 @@ export function TechnologySection() {
               variants={slideInLeft}
               className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary px-4 py-1.5 text-xs font-medium text-muted-foreground"
             >
-              Nuestra tecnologia
+              Conoce +Control
             </motion.span>
             <motion.h2
               variants={slideInLeft}
               className="mt-4 text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl font-mono"
             >
-              Construido para el futuro de los negocios
+              El sistema de facturacion que tu empresa necesita
             </motion.h2>
             <motion.p
               variants={slideInLeft}
               className="mt-4 text-pretty text-lg leading-relaxed text-muted-foreground"
             >
-              Nuestra plataforma combina lo mejor de la inteligencia artificial,
-              la computacion en la nube y la seguridad empresarial para ofrecer
-              soluciones que realmente transforman.
+              +Control es la plataforma integral que centraliza toda tu gestion
+              administrativa, operativa y financiera. Disenada para empresas
+              colombianas que buscan eficiencia, seguridad y cumplimiento
+              normativo sin complicaciones.
             </motion.p>
 
             <motion.ul

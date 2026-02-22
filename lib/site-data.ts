@@ -1,11 +1,17 @@
 export const siteConfig = {
   name: "Grupo Odren",
+  product: "+Control",
+  productTagline: "Sistema de Facturacion",
   description:
-    "Soluciones tecnologicas de vanguardia para impulsar tu negocio al siguiente nivel.",
+    "Toda la gestion administrativa, operativa y financiera en un solo lugar. Seguro, facil de usar y 10 veces mas rapido.",
+  contactEmail: "contacto@mascontrol.com.co",
+  contactPhone: "+57 320-4359-590",
+  website: "mascontrol.com.co",
   navLinks: [
     { label: "Inicio", href: "#hero" },
-    { label: "Funcionalidades", href: "#features" },
-    { label: "Tecnologia", href: "#technology" },
+    { label: "Modulos", href: "#features" },
+    { label: "Conoce +Control", href: "#technology" },
+    { label: "Precios", href: "#precios" },
     { label: "Contacto", href: "#contacto" },
   ],
 } as const;
@@ -18,61 +24,73 @@ export interface Feature {
 
 export const features: Feature[] = [
   {
-    title: "Automatizacion Inteligente",
+    title: "Facturacion Electronica",
     description:
-      "Optimiza tus flujos de trabajo con inteligencia artificial que aprende y se adapta a tu negocio.",
-    icon: "Zap",
+      "Genera facturas electronicas validas ante la DIAN de forma rapida, segura y sin complicaciones.",
+    icon: "FileText",
   },
   {
-    title: "Analisis en Tiempo Real",
+    title: "Factura POS",
     description:
-      "Visualiza metricas clave al instante con dashboards interactivos y reportes personalizados.",
-    icon: "BarChart3",
+      "Emite facturas POS desde cualquier punto de venta con agilidad y cumplimiento normativo.",
+    icon: "Monitor",
   },
   {
-    title: "Seguridad Avanzada",
+    title: "Documento Soporte Electronico",
     description:
-      "Proteccion de datos de nivel empresarial con cifrado de extremo a extremo y cumplimiento normativo.",
-    icon: "Shield",
+      "Crea documentos soporte electronicos para compras a proveedores no obligados a facturar.",
+    icon: "FileCheck",
   },
   {
-    title: "Escalabilidad Total",
+    title: "Acuse Radian",
     description:
-      "Infraestructura en la nube que crece contigo, desde startups hasta grandes corporaciones.",
-    icon: "Layers",
+      "Gestiona los acuses de recibo y eventos RADIAN de la DIAN de manera automatizada.",
+    icon: "CheckSquare",
   },
   {
-    title: "Integraciones Sin Limites",
+    title: "Inventario",
     description:
-      "Conecta con mas de 200 herramientas y plataformas sin fricciones ni configuraciones complejas.",
-    icon: "Plug",
+      "Controla entradas, salidas y existencias de tus productos en tiempo real desde cualquier dispositivo.",
+    icon: "Package",
   },
   {
-    title: "Soporte 24/7",
+    title: "Compras",
     description:
-      "Equipo de expertos disponible las 24 horas para asegurar la continuidad de tu operacion.",
-    icon: "Headphones",
+      "Registra y gestiona todas las compras de tu empresa, manteniendo tus cuentas claras y organizadas.",
+    icon: "ShoppingCart",
+  },
+  {
+    title: "Gastos",
+    description:
+      "Registra y categoriza todos los gastos operativos para un control financiero completo.",
+    icon: "Wallet",
+  },
+  {
+    title: "Usuarios y Permisos",
+    description:
+      "Administra multiples usuarios con roles y permisos personalizados para cada area de tu empresa.",
+    icon: "Users",
   },
 ];
 
 export const techStats = [
-  { value: "99.9%", label: "Uptime garantizado" },
-  { value: "+200", label: "Integraciones disponibles" },
-  { value: "50ms", label: "Tiempo de respuesta" },
-  { value: "+10K", label: "Empresas confian en nosotros" },
+  { value: "10x", label: "Mas rapido que otros sistemas" },
+  { value: "+5K", label: "Empresas confian en nosotros" },
+  { value: "99.9%", label: "Disponibilidad garantizada" },
+  { value: "24/7", label: "Soporte y acompanamiento" },
 ];
 
 export const footerLinks = {
   producto: [
-    { label: "Funcionalidades", href: "#features" },
-    { label: "Precios", href: "#" },
-    { label: "Integraciones", href: "#" },
-    { label: "Changelog", href: "#" },
+    { label: "Facturacion Electronica", href: "#features" },
+    { label: "Factura POS", href: "#features" },
+    { label: "Inventario", href: "#features" },
+    { label: "Precios", href: "#precios" },
   ],
   empresa: [
-    { label: "Nosotros", href: "#technology" },
-    { label: "Blog", href: "#" },
-    { label: "Carreras", href: "#" },
+    { label: "Conoce +Control", href: "#technology" },
+    { label: "Prueba Gratis", href: "#contacto" },
+    { label: "Escuela", href: "#" },
     { label: "Contacto", href: "#contacto" },
   ],
   legal: [

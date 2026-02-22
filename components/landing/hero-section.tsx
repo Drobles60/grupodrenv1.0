@@ -9,7 +9,7 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pt-20"
+      className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pt-28 md:pt-32"
     >
       <FloatingShapes />
 
@@ -22,7 +22,7 @@ export function HeroSection() {
         <motion.div variants={fadeInUp} className="mb-6">
           <span className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary px-4 py-1.5 text-xs font-medium text-muted-foreground">
             <span className="h-1.5 w-1.5 rounded-full bg-[#4ecdc4]" />
-            Tecnologia de nueva generacion
+            {"Seguro \u00B7 Facil de usar \u00B7 10 veces mas rapido"}
           </span>
         </motion.div>
 
@@ -30,9 +30,9 @@ export function HeroSection() {
           variants={fadeInUp}
           className="text-balance text-4xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl font-mono"
         >
-          Impulsa tu negocio con{" "}
+          Toma el Control de tus{" "}
           <span className="bg-gradient-to-r from-[#4ecdc4] via-[#3b82f6] to-[#6366f1] bg-clip-text text-transparent">
-            tecnologia inteligente
+            Finanzas y tu Empresa
           </span>
         </motion.h1>
 
@@ -40,9 +40,9 @@ export function HeroSection() {
           variants={fadeInUp}
           className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground md:text-xl"
         >
-          Grupo Odren ofrece soluciones SaaS de vanguardia que transforman la
-          manera en que las empresas operan, crecen y compiten en el mercado
-          digital.
+          Toda la gestion administrativa, operativa y financiera en un solo
+          lugar. Empieza tus pruebas gratis, nuestros asesores te acompanan
+          en todo el proceso, sin excusas ni tiempos de espera.
         </motion.p>
 
         <motion.div
@@ -50,17 +50,17 @@ export function HeroSection() {
           className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
         >
           <a
-            href="#cta"
+            href="#contacto"
             className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#3b82f6] to-[#6366f1] px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:brightness-110 hover:shadow-xl hover:shadow-[#3b82f6]/20"
           >
-            Solicitar demo
+            Empezar a probar
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
-            href="#features"
+            href="#precios"
             className="inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-background px-8 py-3.5 text-sm font-semibold text-foreground transition-all hover:bg-secondary"
           >
-            Explorar funcionalidades
+            Ver planes y precios
           </a>
         </motion.div>
       </motion.div>
