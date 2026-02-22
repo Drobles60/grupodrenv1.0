@@ -39,14 +39,14 @@ export function CtaSection() {
               className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
             >
               <a
-                href="#"
+                href="#contacto"
                 className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#4ecdc4] to-[#3b82f6] px-8 py-3.5 text-sm font-semibold text-[#0f172a] transition-all hover:shadow-xl hover:shadow-[#4ecdc4]/30"
               >
                 Solicitar demo gratuita
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </a>
               <a
-                href="#"
+                href="#contacto"
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-primary-foreground/20 px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:bg-primary-foreground/10"
               >
                 Hablar con ventas
