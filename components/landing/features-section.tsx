@@ -63,7 +63,7 @@ export function FeaturesSection() {
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
                 className="group relative rounded-2xl border border-border bg-card p-8 transition-shadow hover:shadow-lg hover:shadow-primary/5"
               >
-                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#3b82f6]/10 text-[#3b82f6] transition-colors group-hover:bg-gradient-to-br group-hover:from-[#4ecdc4] group-hover:to-[#3b82f6] group-hover:text-[#0f172a]">
                   {Icon && <Icon className="h-6 w-6" />}
                 </div>
                 <h3 className="text-lg font-semibold text-foreground">

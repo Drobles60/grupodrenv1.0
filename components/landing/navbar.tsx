@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { siteConfig } from "@/lib/site-data";
@@ -17,10 +18,14 @@ export function Navbar() {
       className="fixed top-0 left-0 right-0 z-50 border-b border-border/40 bg-background/80 backdrop-blur-xl"
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <a href="#hero" className="flex items-center gap-2">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
-            <span className="text-sm font-bold text-primary-foreground">GO</span>
-          </div>
+        <a href="#hero" className="flex items-center gap-3">
+          <Image
+            src="/images/logo-grupo-odren.jpeg"
+            alt="Grupo Odren logo"
+            width={40}
+            height={40}
+            className="rounded-lg"
+          />
           <span className="text-lg font-bold tracking-tight text-foreground font-mono">
             {siteConfig.name}
           </span>
@@ -42,7 +47,7 @@ export function Navbar() {
         <div className="hidden md:block">
           <a
             href="#cta"
-            className="inline-flex items-center justify-center rounded-lg bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:brightness-110 hover:shadow-lg hover:shadow-primary/25"
+            className="inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-[#3b82f6] to-[#6366f1] px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:brightness-110 hover:shadow-lg hover:shadow-[#3b82f6]/25"
           >
             Comenzar ahora
           </a>
@@ -81,7 +86,7 @@ export function Navbar() {
                 <a
                   href="#cta"
                   onClick={() => setMobileOpen(false)}
-                  className="block rounded-lg bg-primary px-3 py-2.5 text-center text-sm font-medium text-primary-foreground"
+                  className="block rounded-lg bg-gradient-to-r from-[#3b82f6] to-[#6366f1] px-3 py-2.5 text-center text-sm font-medium text-primary-foreground"
                 >
                   Comenzar ahora
                 </a>

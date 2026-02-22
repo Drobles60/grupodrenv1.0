@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { fadeInUp, staggerContainer } from "@/lib/animations";
 import { siteConfig, footerLinks } from "@/lib/site-data";
@@ -16,10 +17,14 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <motion.div variants={fadeInUp} className="lg:col-span-1">
-            <a href="#hero" className="flex items-center gap-2">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
-                <span className="text-sm font-bold text-primary-foreground">GO</span>
-              </div>
+            <a href="#hero" className="flex items-center gap-3">
+              <Image
+                src="/images/logo-grupo-odren.jpeg"
+                alt="Grupo Odren logo"
+                width={40}
+                height={40}
+                className="rounded-lg"
+              />
               <span className="text-lg font-bold tracking-tight text-foreground font-mono">
                 {siteConfig.name}
               </span>

@@ -13,11 +13,11 @@ export function CtaSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-primary/80 px-8 py-16 text-center md:px-16 md:py-24"
+          className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0f172a] via-[#1e3a5f] to-[#164e63] px-8 py-16 text-center md:px-16 md:py-24"
         >
           <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-            <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent/20 blur-3xl" />
-            <div className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-accent/10 blur-3xl" />
+            <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#4ecdc4]/20 blur-3xl" />
+            <div className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-[#6366f1]/15 blur-3xl" />
           </div>
 
           <div className="relative z-10">
@@ -40,7 +40,7 @@ export function CtaSection() {
             >
               <a
                 href="#"
-                className="group inline-flex items-center justify-center gap-2 rounded-xl bg-background px-8 py-3.5 text-sm font-semibold text-foreground transition-all hover:shadow-xl"
+                className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#4ecdc4] to-[#3b82f6] px-8 py-3.5 text-sm font-semibold text-[#0f172a] transition-all hover:shadow-xl hover:shadow-[#4ecdc4]/30"
               >
                 Solicitar demo gratuita
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

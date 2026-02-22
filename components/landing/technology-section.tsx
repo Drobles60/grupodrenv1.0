@@ -57,7 +57,7 @@ export function TechnologySection() {
                   variants={slideInLeft}
                   className="flex items-center gap-3 text-foreground"
                 >
-                  <CheckCircle2 className="h-5 w-5 shrink-0 text-accent" />
+                  <CheckCircle2 className="h-5 w-5 shrink-0 text-[#4ecdc4]" />
                   <span className="text-sm leading-relaxed">{benefit}</span>
                 </motion.li>
               ))}
@@ -78,7 +78,7 @@ export function TechnologySection() {
                 whileHover={{ scale: 1.03, transition: { duration: 0.2 } }}
                 className="flex flex-col items-center justify-center rounded-2xl border border-border bg-card p-8 text-center transition-shadow hover:shadow-lg hover:shadow-primary/5"
               >
-                <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-3xl font-bold text-transparent md:text-4xl font-mono">
+                <span className="bg-gradient-to-r from-[#4ecdc4] via-[#3b82f6] to-[#6366f1] bg-clip-text text-3xl font-bold text-transparent md:text-4xl font-mono">
                   {stat.value}
                 </span>
                 <span className="mt-2 text-sm text-muted-foreground">
