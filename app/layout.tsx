@@ -8,8 +8,8 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space-grotesk" });
 
 export const metadata: Metadata = {
-  title: '+Control | Sistema de Facturacion - Grupo Odren',
-  description: 'Toda la gestion administrativa, operativa y financiera en un solo lugar. Facturacion electronica, inventario, compras y gastos. Seguro, facil de usar y 10 veces mas rapido.',
+  title: 'Grupo Odren | Soluciones Tecnologicas SaaS',
+  description: 'Grupo Odren: soluciones tecnologicas de vanguardia para impulsar tu negocio al siguiente nivel. Automatizacion, datos y cloud.',
   generator: 'v0.app',
   icons: {
     icon: [

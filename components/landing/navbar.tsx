@@ -31,20 +31,12 @@ export function Navbar() {
               {siteConfig.contactPhone}
             </a>
           </div>
-          <div className="flex items-center gap-4">
-            <a
-              href="#"
-              className="text-xs font-medium text-background/80 transition-colors hover:text-background"
-            >
-              Area de clientes
-            </a>
-            <a
-              href="#"
-              className="rounded-md bg-[#4ecdc4] px-3 py-1 text-xs font-semibold text-[#0f172a] transition-colors hover:bg-[#4ecdc4]/90"
-            >
-              Escuela
-            </a>
-          </div>
+          <a
+            href="#"
+            className="rounded-md bg-[#4ecdc4] px-3 py-1 text-xs font-semibold text-[#0f172a] transition-colors hover:bg-[#4ecdc4]/90"
+          >
+            Area de clientes
+          </a>
         </div>
       </div>
 
@@ -64,14 +56,9 @@ export function Navbar() {
               height={40}
               className="rounded-lg"
             />
-            <div className="flex flex-col">
-              <span className="text-lg font-bold leading-tight tracking-tight text-foreground font-mono">
-                {siteConfig.product}
-              </span>
-              <span className="text-[10px] font-medium uppercase tracking-widest text-muted-foreground">
-                {siteConfig.productTagline}
-              </span>
-            </div>
+            <span className="text-lg font-bold tracking-tight text-foreground font-mono">
+              {siteConfig.name}
+            </span>
           </a>
 
           <ul className="hidden items-center gap-8 lg:flex">
@@ -90,15 +77,9 @@ export function Navbar() {
           <div className="hidden lg:flex lg:items-center lg:gap-3">
             <a
               href="#contacto"
-              className="inline-flex items-center justify-center rounded-lg border border-border bg-background px-4 py-2.5 text-sm font-medium text-foreground transition-all hover:bg-secondary"
-            >
-              Prueba gratis
-            </a>
-            <a
-              href="#contacto"
               className="inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-[#3b82f6] to-[#6366f1] px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:brightness-110 hover:shadow-lg hover:shadow-[#3b82f6]/25"
             >
-              Empezar a probar
+              Comenzar ahora
             </a>
           </div>
 
@@ -120,7 +101,6 @@ export function Navbar() {
               className="overflow-hidden border-t border-border/40 bg-background lg:hidden"
             >
               <ul className="flex flex-col gap-1 px-6 py-4">
-                {/* Mobile contact info */}
                 <li className="mb-3 flex flex-col gap-2 border-b border-border pb-3">
                   <a
                     href={`mailto:${siteConfig.contactEmail}`}
@@ -149,20 +129,13 @@ export function Navbar() {
                     </a>
                   </li>
                 ))}
-                <li className="mt-2 flex flex-col gap-2">
-                  <a
-                    href="#contacto"
-                    onClick={() => setMobileOpen(false)}
-                    className="block rounded-lg border border-border px-3 py-2.5 text-center text-sm font-medium text-foreground"
-                  >
-                    Prueba gratis
-                  </a>
+                <li className="mt-2">
                   <a
                     href="#contacto"
                     onClick={() => setMobileOpen(false)}
                     className="block rounded-lg bg-gradient-to-r from-[#3b82f6] to-[#6366f1] px-3 py-2.5 text-center text-sm font-medium text-primary-foreground"
                   >
-                    Empezar a probar
+                    Comenzar ahora
                   </a>
                 </li>
               </ul>

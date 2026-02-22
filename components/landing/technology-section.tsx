@@ -6,11 +6,11 @@ import { techStats } from "@/lib/site-data";
 import { CheckCircle2 } from "lucide-react";
 
 const benefits = [
-  "Cumplimiento total con normativas DIAN",
-  "Facturacion electronica en segundos",
-  "Acceso desde cualquier dispositivo",
-  "Acompanamiento permanente de asesores expertos",
-  "Actualizaciones automaticas sin costo adicional",
+  "Infraestructura escalable y de alta disponibilidad",
+  "Automatizacion de procesos en tiempo real",
+  "Integraciones con cualquier sistema existente",
+  "Acompanamiento permanente de expertos tecnologicos",
+  "Actualizaciones continuas sin costo adicional",
 ];
 
 export function TechnologySection() {
@@ -28,22 +28,21 @@ export function TechnologySection() {
               variants={slideInLeft}
               className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary px-4 py-1.5 text-xs font-medium text-muted-foreground"
             >
-              Conoce +Control
+              Nuestra tecnologia
             </motion.span>
             <motion.h2
               variants={slideInLeft}
               className="mt-4 text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl font-mono"
             >
-              El sistema de facturacion que tu empresa necesita
+              Tecnologia de vanguardia para empresas modernas
             </motion.h2>
             <motion.p
               variants={slideInLeft}
               className="mt-4 text-pretty text-lg leading-relaxed text-muted-foreground"
             >
-              +Control es la plataforma integral que centraliza toda tu gestion
-              administrativa, operativa y financiera. Disenada para empresas
-              colombianas que buscan eficiencia, seguridad y cumplimiento
-              normativo sin complicaciones.
+              En Grupo Odren combinamos inteligencia artificial, cloud computing
+              y automatizacion para crear plataformas que impulsan la
+              productividad y la innovacion en tu empresa.
             </motion.p>
 
             <motion.ul

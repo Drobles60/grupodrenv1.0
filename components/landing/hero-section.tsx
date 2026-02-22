@@ -22,7 +22,7 @@ export function HeroSection() {
         <motion.div variants={fadeInUp} className="mb-6">
           <span className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary px-4 py-1.5 text-xs font-medium text-muted-foreground">
             <span className="h-1.5 w-1.5 rounded-full bg-[#4ecdc4]" />
-            {"Seguro \u00B7 Facil de usar \u00B7 10 veces mas rapido"}
+            Soluciones tecnologicas de vanguardia
           </span>
         </motion.div>
 
@@ -30,9 +30,9 @@ export function HeroSection() {
           variants={fadeInUp}
           className="text-balance text-4xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl font-mono"
         >
-          Toma el Control de tus{" "}
+          Impulsa tu negocio con{" "}
           <span className="bg-gradient-to-r from-[#4ecdc4] via-[#3b82f6] to-[#6366f1] bg-clip-text text-transparent">
-            Finanzas y tu Empresa
+            tecnologia inteligente
           </span>
         </motion.h1>
 
@@ -40,9 +40,9 @@ export function HeroSection() {
           variants={fadeInUp}
           className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground md:text-xl"
         >
-          Toda la gestion administrativa, operativa y financiera en un solo
-          lugar. Empieza tus pruebas gratis, nuestros asesores te acompanan
-          en todo el proceso, sin excusas ni tiempos de espera.
+          En Grupo Odren desarrollamos soluciones tecnologicas que transforman
+          la manera en que las empresas operan. Automatizacion, datos y cloud
+          para llevar tu negocio al siguiente nivel.
         </motion.p>
 
         <motion.div
@@ -53,14 +53,14 @@ export function HeroSection() {
             href="#contacto"
             className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#3b82f6] to-[#6366f1] px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:brightness-110 hover:shadow-xl hover:shadow-[#3b82f6]/20"
           >
-            Empezar a probar
+            Solicitar demo gratuita
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
-            href="#precios"
+            href="#features"
             className="inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-background px-8 py-3.5 text-sm font-semibold text-foreground transition-all hover:bg-secondary"
           >
-            Ver planes y precios
+            Conocer soluciones
           </a>
         </motion.div>
       </motion.div>

@@ -25,15 +25,15 @@ export function CtaSection() {
               variants={fadeInUp}
               className="text-balance text-3xl font-bold tracking-tight text-primary-foreground sm:text-4xl md:text-5xl font-mono"
             >
-              Empieza a facturar hoy mismo
+              Lleva tu empresa al siguiente nivel
             </motion.h2>
             <motion.p
               variants={fadeInUp}
               className="mx-auto mt-4 max-w-2xl text-pretty text-lg leading-relaxed text-primary-foreground/80"
             >
-              Prueba +Control gratis y descubre por que miles de empresas
-              colombianas ya confian en nosotros para su facturacion electronica,
-              inventario y gestion financiera.
+              Agenda una demo gratuita y descubre como las soluciones
+              de Grupo Odren pueden transformar la operacion de tu negocio.
+              Sin compromisos, sin tiempos de espera.
             </motion.p>
             <motion.div
               variants={fadeInUp}
@@ -43,14 +43,14 @@ export function CtaSection() {
                 href="#contacto"
                 className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#4ecdc4] to-[#3b82f6] px-8 py-3.5 text-sm font-semibold text-[#0f172a] transition-all hover:shadow-xl hover:shadow-[#4ecdc4]/30"
               >
-                Empezar a probar
+                Solicitar demo gratuita
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </a>
               <a
-                href="#precios"
+                href="#contacto"
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-primary-foreground/20 px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:bg-primary-foreground/10"
               >
-                Ver planes y precios
+                Hablar con ventas
               </a>
             </motion.div>
           </div>

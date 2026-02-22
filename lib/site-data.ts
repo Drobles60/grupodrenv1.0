@@ -1,17 +1,14 @@
 export const siteConfig = {
   name: "Grupo Odren",
-  product: "+Control",
-  productTagline: "Sistema de Facturacion",
   description:
-    "Toda la gestion administrativa, operativa y financiera en un solo lugar. Seguro, facil de usar y 10 veces mas rapido.",
-  contactEmail: "contacto@mascontrol.com.co",
+    "Soluciones tecnologicas de vanguardia para impulsar tu negocio al siguiente nivel. Seguro, escalable y facil de usar.",
+  contactEmail: "contacto@grupoodren.com",
   contactPhone: "+57 320-4359-590",
-  website: "mascontrol.com.co",
+  website: "grupoodren.com",
   navLinks: [
     { label: "Inicio", href: "#hero" },
-    { label: "Modulos", href: "#features" },
-    { label: "Conoce +Control", href: "#technology" },
-    { label: "Precios", href: "#precios" },
+    { label: "Soluciones", href: "#features" },
+    { label: "Tecnologia", href: "#technology" },
     { label: "Contacto", href: "#contacto" },
   ],
 } as const;
@@ -24,73 +21,61 @@ export interface Feature {
 
 export const features: Feature[] = [
   {
-    title: "Facturacion Electronica",
+    title: "Automatizacion Inteligente",
     description:
-      "Genera facturas electronicas validas ante la DIAN de forma rapida, segura y sin complicaciones.",
-    icon: "FileText",
+      "Automatiza procesos complejos con flujos de trabajo inteligentes que se adaptan a las necesidades de tu empresa.",
+    icon: "Zap",
   },
   {
-    title: "Factura POS",
+    title: "Analisis de Datos",
     description:
-      "Emite facturas POS desde cualquier punto de venta con agilidad y cumplimiento normativo.",
-    icon: "Monitor",
+      "Dashboards en tiempo real y reportes avanzados que transforman tus datos en decisiones estrategicas.",
+    icon: "BarChart3",
   },
   {
-    title: "Documento Soporte Electronico",
+    title: "Infraestructura Cloud",
     description:
-      "Crea documentos soporte electronicos para compras a proveedores no obligados a facturar.",
-    icon: "FileCheck",
+      "Infraestructura cloud de alta disponibilidad, escalable y segura para tus aplicaciones criticas.",
+    icon: "Cloud",
   },
   {
-    title: "Acuse Radian",
+    title: "Integraciones API",
     description:
-      "Gestiona los acuses de recibo y eventos RADIAN de la DIAN de manera automatizada.",
-    icon: "CheckSquare",
+      "Conecta todos tus sistemas con nuestras APIs robustas y documentacion clara para desarrolladores.",
+    icon: "Link",
   },
   {
-    title: "Inventario",
+    title: "Seguridad Avanzada",
     description:
-      "Controla entradas, salidas y existencias de tus productos en tiempo real desde cualquier dispositivo.",
-    icon: "Package",
+      "Proteccion de datos con encriptacion de extremo a extremo, auditorias y cumplimiento normativo.",
+    icon: "Shield",
   },
   {
-    title: "Compras",
+    title: "Soporte Dedicado",
     description:
-      "Registra y gestiona todas las compras de tu empresa, manteniendo tus cuentas claras y organizadas.",
-    icon: "ShoppingCart",
-  },
-  {
-    title: "Gastos",
-    description:
-      "Registra y categoriza todos los gastos operativos para un control financiero completo.",
-    icon: "Wallet",
-  },
-  {
-    title: "Usuarios y Permisos",
-    description:
-      "Administra multiples usuarios con roles y permisos personalizados para cada area de tu empresa.",
-    icon: "Users",
+      "Equipo de expertos disponible 24/7 para acompanarte en cada etapa de tu transformacion digital.",
+    icon: "Headphones",
   },
 ];
 
 export const techStats = [
-  { value: "10x", label: "Mas rapido que otros sistemas" },
-  { value: "+5K", label: "Empresas confian en nosotros" },
   { value: "99.9%", label: "Disponibilidad garantizada" },
+  { value: "+200", label: "Empresas confian en nosotros" },
+  { value: "10x", label: "Mas rapido que la competencia" },
   { value: "24/7", label: "Soporte y acompanamiento" },
 ];
 
 export const footerLinks = {
-  producto: [
-    { label: "Facturacion Electronica", href: "#features" },
-    { label: "Factura POS", href: "#features" },
-    { label: "Inventario", href: "#features" },
-    { label: "Precios", href: "#precios" },
+  soluciones: [
+    { label: "Automatizacion", href: "#features" },
+    { label: "Analisis de datos", href: "#features" },
+    { label: "Infraestructura cloud", href: "#features" },
+    { label: "Integraciones", href: "#features" },
   ],
   empresa: [
-    { label: "Conoce +Control", href: "#technology" },
-    { label: "Prueba Gratis", href: "#contacto" },
-    { label: "Escuela", href: "#" },
+    { label: "Sobre nosotros", href: "#technology" },
+    { label: "Blog", href: "#" },
+    { label: "Carreras", href: "#" },
     { label: "Contacto", href: "#contacto" },
   ],
   legal: [

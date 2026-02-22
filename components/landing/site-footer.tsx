@@ -26,14 +26,9 @@ export function SiteFooter() {
                 height={40}
                 className="rounded-lg"
               />
-              <div className="flex flex-col">
-                <span className="text-lg font-bold leading-tight tracking-tight text-foreground font-mono">
-                  {siteConfig.product}
-                </span>
-                <span className="text-[10px] font-medium uppercase tracking-widest text-muted-foreground">
-                  {siteConfig.productTagline}
-                </span>
-              </div>
+              <span className="text-lg font-bold tracking-tight text-foreground font-mono">
+                {siteConfig.name}
+              </span>
             </a>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
               {siteConfig.description}
@@ -66,9 +61,9 @@ export function SiteFooter() {
           </motion.div>
 
           <motion.div variants={fadeInUp}>
-            <h4 className="text-sm font-semibold text-foreground">Producto</h4>
+            <h4 className="text-sm font-semibold text-foreground">Soluciones</h4>
             <ul className="mt-4 flex flex-col gap-3">
-              {footerLinks.producto.map((link) => (
+              {footerLinks.soluciones.map((link) => (
                 <li key={link.label}>
                   <a
                     href={link.href}
@@ -119,17 +114,17 @@ export function SiteFooter() {
           className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 md:flex-row"
         >
           <p className="text-sm text-muted-foreground">
-            {"2026 Grupo Odren \u00B7 +Control Sistema de Facturacion. Todos los derechos reservados."}
+            {"2026 Grupo Odren. Todos los derechos reservados."}
           </p>
           <div className="flex items-center gap-6">
             <a href="#" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              Facebook
+              LinkedIn
             </a>
             <a href="#" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              Instagram
+              Twitter
             </a>
             <a href="#" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              YouTube
+              GitHub
             </a>
           </div>
         </motion.div>

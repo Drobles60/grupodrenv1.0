@@ -4,26 +4,22 @@ import { motion } from "framer-motion";
 import { fadeInUp, staggerContainer } from "@/lib/animations";
 import { features } from "@/lib/site-data";
 import {
-  FileText,
-  Monitor,
-  FileCheck,
-  CheckSquare,
-  Package,
-  ShoppingCart,
-  Wallet,
-  Users,
+  Zap,
+  BarChart3,
+  Cloud,
+  Link,
+  Shield,
+  Headphones,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 const iconMap: Record<string, LucideIcon> = {
-  FileText,
-  Monitor,
-  FileCheck,
-  CheckSquare,
-  Package,
-  ShoppingCart,
-  Wallet,
-  Users,
+  Zap,
+  BarChart3,
+  Cloud,
+  Link,
+  Shield,
+  Headphones,
 };
 
 export function FeaturesSection() {
@@ -41,20 +37,21 @@ export function FeaturesSection() {
             variants={fadeInUp}
             className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary px-4 py-1.5 text-xs font-medium text-muted-foreground"
           >
-            Modulos a la medida
+            Nuestras soluciones
           </motion.span>
           <motion.h2
             variants={fadeInUp}
             className="mt-4 text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl font-mono"
           >
-            Todo lo que necesitas para tu empresa
+            Herramientas que transforman tu empresa
           </motion.h2>
           <motion.p
             variants={fadeInUp}
             className="mx-auto mt-4 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground"
           >
-            Facturacion electronica, inventario, compras, gastos y mucho mas.
-            Modulos disenados para que tengas el control total de tu negocio.
+            Desde automatizacion hasta infraestructura cloud, ofrecemos
+            soluciones integrales para que tu empresa opere con eficiencia
+            y escale sin limites.
           </motion.p>
         </motion.div>
 
@@ -63,7 +60,7 @@ export function FeaturesSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-50px" }}
-          className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
         >
           {features.map((feature) => {
             const Icon = iconMap[feature.icon];
