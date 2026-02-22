@@ -64,12 +64,12 @@ export function ContactsTable({ initialContacts }: ContactsTableProps) {
   const filtered = useMemo(() => {
     let result = contacts;
     if (filterStatus !== "todos") {
-      result = result.filter((c) => c.estado === filterStatus);
+      result = result.filter((c: ContactMessage) => c.estado === filterStatus);
     }
     if (search.trim()) {
       const q = search.toLowerCase();
       result = result.filter(
-        (c) =>
+        (c: ContactMessage) =>
           c.nombre.toLowerCase().includes(q) ||
           c.email.toLowerCase().includes(q) ||
           c.empresa.toLowerCase().includes(q) ||
@@ -82,7 +82,7 @@ export function ContactsTable({ initialContacts }: ContactsTableProps) {
   const counts = useMemo(() => {
     const map: Record<string, number> = { todos: contacts.length };
     for (const s of contactStatuses) {
-      map[s] = contacts.filter((c) => c.estado === s).length;
+      map[s] = contacts.filter((c: ContactMessage) => c.estado === s).length;
     }
     return map;
   }, [contacts]);
@@ -163,7 +163,7 @@ export function ContactsTable({ initialContacts }: ContactsTableProps) {
               </TableRow>
             </TableHeader>
             <TableBody>
-              {filtered.map((contact) => (
+              {filtered.map((contact: ContactMessage) => (
                 <TableRow
                   key={contact.id}
                   onClick={() => setSelectedContact(contact)}
@@ -171,13 +171,13 @@ export function ContactsTable({ initialContacts }: ContactsTableProps) {
                     contact.estado === "nuevo" ? "font-medium" : ""
                   }`}
                 >
-                  <TableCell className="max-w-[140px] truncate">
+                  <TableCell className="max-w-35 truncate">
                     {contact.nombre}
                   </TableCell>
-                  <TableCell className="max-w-[180px] truncate text-muted-foreground">
+                  <TableCell className="max-w-45 truncate text-muted-foreground">
                     {contact.email}
                   </TableCell>
-                  <TableCell className="hidden max-w-[140px] truncate text-muted-foreground md:table-cell">
+                  <TableCell className="hidden max-w-35 truncate text-muted-foreground md:table-cell">
                     {contact.empresa}
                   </TableCell>
                   <TableCell className="hidden text-muted-foreground lg:table-cell">
@@ -186,9 +186,9 @@ export function ContactsTable({ initialContacts }: ContactsTableProps) {
                   <TableCell>
                     <Badge
                       variant="outline"
-                      className={statusConfig[contact.estado].className}
+                      className={statusConfig[contact.estado as ContactStatus].className}
                     >
-                      {statusConfig[contact.estado].label}
+                      {statusConfig[contact.estado as ContactStatus].label}
                     </Badge>
                   </TableCell>
                   <TableCell className="hidden whitespace-nowrap text-xs text-muted-foreground sm:table-cell">

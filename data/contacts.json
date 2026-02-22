@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "71956bac-3876-4ab3-b781-e9cb30a24c96",
+    "nombre": "diego",
+    "email": "roblesdiegoandres@outlook.es",
+    "telefono": "+573134453746",
+    "empresa": "ruca",
+    "asunto": "Prueba gratis",
+    "mensaje": "neceewefwe",
+    "estado": "nuevo",
+    "createdAt": "2026-02-22T16:18:55.607Z"
+  }
+]
