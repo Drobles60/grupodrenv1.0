@@ -41,9 +41,9 @@ export function CtaSection() {
             >
               <a
                 href="#contacto"
-                className="group inline-flex items-center justify-center gap-2 rounded-xl bg-linear-to-r from-[#4ecdc4] to-[#3b82f6] px-8 py-3.5 text-sm font-semibold text-[#0f172a] transition-all hover:shadow-xl hover:shadow-[#4ecdc4]/30"
+                className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#4ecdc4] to-[#3b82f6] px-8 py-3.5 text-sm font-semibold text-[#0f172a] transition-all hover:scale-105 hover:shadow-xl hover:shadow-[#4ecdc4]/30"
               >
-                Solicitar demo gratuita
+                🚀 Háblanos de tu proyecto
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </a>
               <a

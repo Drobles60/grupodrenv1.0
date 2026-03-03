@@ -123,3 +123,8 @@
     @apply bg-background text-foreground;
   }
 }
+
+@utility content-visibility-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 1000px;
+}

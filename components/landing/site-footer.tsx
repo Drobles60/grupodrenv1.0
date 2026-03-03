@@ -1,134 +1,49 @@
-"use client";
+import Link from "next/link";
+import { siteConfig } from "@/lib/site-data";
 
-import Image from "next/image";
-import { motion } from "framer-motion";
-import { Mail, Phone, Globe } from "lucide-react";
-import { fadeInUp, staggerContainer } from "@/lib/animations";
-import { siteConfig, footerLinks } from "@/lib/site-data";
+const footerLinks = [
+  { label: "Soluciones", href: "#soluciones-panel" },
+  { label: "Tecnologia", href: "#technology" },
+  { label: "Contacto", href: "#contacto" },
+  { label: "Email", href: `mailto:${siteConfig.contactEmail}` },
+];
 
 export function SiteFooter() {
+  const year = new Date().getFullYear();
+
   return (
-    <motion.footer
-      variants={staggerContainer}
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, margin: "-50px" }}
-      className="border-t border-border bg-card px-6 py-16"
-    >
+    <footer className="border-t border-white/5 bg-[#090d1a] px-6 py-10">
       <div className="mx-auto max-w-7xl">
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
-          <motion.div variants={fadeInUp} className="lg:col-span-1">
-            <a href="#hero" className="flex items-center gap-3">
-              <Image
-                src="/images/logo-grupo-odren.jpeg"
-                alt="Grupo Odren logo"
-                width={40}
-                height={40}
-                className="rounded-lg"
-              />
-              <span className="text-lg font-bold tracking-tight text-foreground font-mono">
-                {siteConfig.name}
-              </span>
-            </a>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-              {siteConfig.description}
-            </p>
-            <div className="mt-5 flex flex-col gap-2">
-              <a
-                href={`mailto:${siteConfig.contactEmail}`}
-                className="flex items-center gap-2 text-xs text-muted-foreground transition-colors hover:text-foreground"
-              >
-                <Mail className="h-3.5 w-3.5" />
-                {siteConfig.contactEmail}
-              </a>
-              <a
-                href={`tel:${siteConfig.contactPhone.replace(/\s/g, "")}`}
-                className="flex items-center gap-2 text-xs text-muted-foreground transition-colors hover:text-foreground"
-              >
-                <Phone className="h-3.5 w-3.5" />
-                {siteConfig.contactPhone}
-              </a>
-              <a
-                href={`https://${siteConfig.website}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 text-xs text-muted-foreground transition-colors hover:text-foreground"
-              >
-                <Globe className="h-3.5 w-3.5" />
-                {siteConfig.website}
-              </a>
-            </div>
-          </motion.div>
+        {/* Top row: Brand + Nav links */}
+        <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+          {/* Brand */}
+          <span className="text-xl font-extrabold tracking-tight font-mono">
+            <span className="text-white">Grupo</span>
+            <span className="text-[#4ecdc4]">Odren</span>
+          </span>
 
-          <motion.div variants={fadeInUp}>
-            <h4 className="text-sm font-semibold text-foreground">Soluciones</h4>
-            <ul className="mt-4 flex flex-col gap-3">
-              {footerLinks.soluciones.map((link) => (
-                <li key={link.label}>
-                  <a
-                    href={link.href}
-                    className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-
-          <motion.div variants={fadeInUp}>
-            <h4 className="text-sm font-semibold text-foreground">Empresa</h4>
-            <ul className="mt-4 flex flex-col gap-3">
-              {footerLinks.empresa.map((link) => (
-                <li key={link.label}>
-                  <a
-                    href={link.href}
-                    className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-
-          <motion.div variants={fadeInUp}>
-            <h4 className="text-sm font-semibold text-foreground">Legal</h4>
-            <ul className="mt-4 flex flex-col gap-3">
-              {footerLinks.legal.map((link) => (
-                <li key={link.label}>
-                  <a
-                    href={link.href}
-                    className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
+          {/* Links */}
+          <nav className="flex flex-wrap gap-x-8 gap-y-2">
+            {footerLinks.map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                className="text-sm text-white/50 transition-colors hover:text-white"
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
         </div>
 
-        <motion.div
-          variants={fadeInUp}
-          className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 md:flex-row"
-        >
-          <p className="text-sm text-muted-foreground">
-            {"2026 Grupo Odren. Todos los derechos reservados."}
-          </p>
-          <div className="flex items-center gap-6">
-            <a href="#" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              LinkedIn
-            </a>
-            <a href="#" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              Twitter
-            </a>
-            <a href="#" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-              GitHub
-            </a>
-          </div>
-        </motion.div>
+        {/* Divider */}
+        <div className="my-6 h-px bg-white/8" />
+
+        {/* Copyright */}
+        <p className="text-center text-xs text-white/30">
+          © {year} Grupo Odren. Todos los derechos reservados. | grupoodren.com
+        </p>
       </div>
-    </motion.footer>
+    </footer>
   );
 }

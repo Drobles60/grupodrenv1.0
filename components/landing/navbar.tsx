@@ -45,7 +45,7 @@ export function Navbar() {
         variants={fadeIn}
         initial="hidden"
         animate="visible"
-        className="border-b border-border/40 bg-background/80 backdrop-blur-xl"
+        className="border-b border-border/20 bg-background/60 backdrop-blur-2xl shadow-sm"
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
           <a href="#hero" className="flex items-center gap-3">
@@ -77,7 +77,7 @@ export function Navbar() {
           <div className="hidden lg:flex lg:items-center lg:gap-3">
             <a
               href="#contacto"
-              className="inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-[#3b82f6] to-[#6366f1] px-5 py-2.5 text-sm font-medium text-primary-foreground transition-all hover:brightness-110 hover:shadow-lg hover:shadow-[#3b82f6]/25"
+              className="inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-[#3b82f6] to-[#6366f1] px-6 py-2.5 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-[#3b82f6]/30"
             >
               Comenzar ahora
             </a>
@@ -85,7 +85,7 @@ export function Navbar() {
 
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="text-foreground lg:hidden"
+            className="text-foreground lg:hidden p-2 -mr-2"
             aria-label={mobileOpen ? "Cerrar menu" : "Abrir menu"}
           >
             {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -123,7 +123,7 @@ export function Navbar() {
                     <a
                       href={link.href}
                       onClick={() => setMobileOpen(false)}
-                      className="block rounded-lg px-3 py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+                      className="block rounded-lg px-3 py-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
                     >
                       {link.label}
                     </a>
